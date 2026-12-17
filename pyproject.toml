@@ -7,6 +7,8 @@ name = "tg-fetch"
 version = "2.0.0"
 description = "Local-first Telegram Intelligence CLI, Sync Engine & MCP Server for AI Agents"
 readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Doan Tran (@trvdo)", email = "doantv.dev@gmail.com" }]
 requires-python = ">=3.11"
 dependencies = [
     "telethon>=1.36.0",
@@ -28,6 +30,10 @@ dev = [
     "pytest>=8.0.0",
     "pytest-asyncio>=0.23.0",
 ]
+
+[project.urls]
+Homepage = "https://trvdo.vercel.app/work"
+Repository = "https://github.com/Gressi-177/tg-fetch"
 
 [project.scripts]
 tg-fetch = "tg_fetch.cli:main"

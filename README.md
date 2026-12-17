@@ -1,5 +1,10 @@
 # tg-fetch
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-38bdf8.svg)](./LICENSE)
+[![Python >=3.11](https://img.shields.io/badge/Python-%3E%3D3.11-3776ab.svg)](https://www.python.org)
+[![SQLite FTS5](https://img.shields.io/badge/Search-SQLite%20FTS5-34d399.svg)](#key-features)
+[![MCP Server](https://img.shields.io/badge/MCP-10%20Read--Only%20Tools-a78bfa.svg)](#key-features)
+
 **Local-first Telegram Intelligence CLI, Incremental Sync Engine & MCP Server for AI Agents.**
 
 `tg-fetch` equips AI agents (Claude Code, Codex, Antigravity, Cursor, Orca) and personal automation workflows to read, search, digest, and incrementally sync Telegram conversations (groups, forum supergroups, channels, DMs, and Saved Messages) with rich context, local SQLite FTS5 caching, automatic secret redaction, and a native read-only MCP server.
@@ -210,3 +215,15 @@ tg-fetch media prune --older-than 30d --max-size-mb 200
 - `*.session`, `*.session-journal`, `.tg_fetch.lock`
 - `tg_fetch.db*`, `memory.json`, `projects.json`, `daily_prompt.md`
 - `out/`, `group_messages.txt`
+
+---
+
+## Author & Related MCP Infrastructure
+
+Built by **Doan Tran (`@trvdo`)** — [Portfolio & Interactive Engineering Notes](https://trvdo.vercel.app/notes).
+
+- **[stagecraft](https://github.com/Gressi-177/stagecraft)** — `<80ms` Git-synced SQLite FTS5 UI Vault & 6-tool MCP server eliminating AI UI slop.
+- **[orca-flow](https://github.com/Gressi-177/orca-flow)** — Zero-dependency multi-agent engineering CLI with `PreToolUse` guards, `<=300`-line ratchets & `git patch-id` seals.
+- **[busynezz.com](https://busynezz.com)** — Live commercial AI social growth SaaS & Remote MCP server for ChatGPT and Claude.
+
+Licensed under the [MIT License](./LICENSE).
